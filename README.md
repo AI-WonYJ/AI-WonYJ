@@ -2,6 +2,16 @@
 
 ## 🏆 Prize
 
+🏆 *2026.12*: [**2026 제24회 임베디드 소프트웨어 경진대회**]()  
+**🥈 은상 – LG전자 CTO상**
+- Project: [HomeVIS (Home + JARVIS)](https://github.com/0Chan204/2026ESWContest_smart_SSCC) (Wi-Fi Sensing 기반 비접촉 수면 감지 시스템)
+- Sector: [스마트 가전 부문](https://www.eswcontest.or.kr/competition/webos.php) (LG전자 후원)
+- Team: SSCC
+- Part: Team Leader · Project Manager · Embedded System 
+- Organization: 산업통상자원부(주최), KESSIA-임베디드소프트웨어·시스템산업협회(주관)
+
+---
+
 🏆 *2026.10*: [**DevDay Exchange Community Hackathon:Seoul**](https://luma.com/f7h7onav?tk=X1NZVk)  
 **🥇 Track2 – 1위**
 - Project: [VIDEX (VIsion + coDEX)](https://github.com/kimssammwu/videx) (시각장애인·저시력자를 위한 AI 시각보조 스마트 안경)
