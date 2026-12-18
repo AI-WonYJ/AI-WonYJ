@@ -46,7 +46,7 @@
 📢 *2026.12.09~11* [**2026 제24회 임베디드 소프트웨어 경진대회**]()  
 
 - Project: [HomeVIS (Home + JARVIS)](https://github.com/0Chan204/2026ESWContest_smart_SSCC) (Wi-Fi Sensing 기반 비접촉 수면 감지 시스템)
-- Location : 2026 코리아 테크 페스티벌 (코엑스)  
+- Location : 2026 코리아 테크 페스티벌 (COEX)  
   <img src="./images/HomeVIS_exchibition.jpg" style="width:50%" alt="Exhibition Photo">
 
 ---
@@ -54,7 +54,7 @@
 📢 *2025.12.03~05* [**2025 제23회 임베디드 소프트웨어 경진대회**](https://scatch.ssu.ac.kr/%eb%89%b4%ec%8a%a4%ec%84%bc%ed%84%b0/%ec%a3%bc%ec%9a%94%eb%89%b4%ec%8a%a4/?slug=%EB%8F%99%EB%B0%A9%EC%98%88%EC%9D%98%EC%A7%80%EA%B5%AD%ED%8C%80-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-sw-%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C-%EA%B8%88%EC%83%81&f=all&keyword=%EB%8F%99%EB%B0%A9%EC%98%88%EC%9D%98%EC%A7%80%EA%B5%AD)  
 
 - Project: [SOOM (Sleep Observation & Optimization Module)](https://github.com/Dongbang-Yeuijiguk/2025ESWContest_smart_3019) (Wi-Fi Sensing 기반 비접촉 수면 감지 시스템)
-- Location : 2025 코리아 테크 페스티벌 (코엑스)  
+- Location : 2025 코리아 테크 페스티벌 (COEX)  
   <img src="./images/SOOM_exchibition.jpg" style="width:50%" alt="Exhibition Photo">  
 
 ---
